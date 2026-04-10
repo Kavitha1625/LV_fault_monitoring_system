@@ -1,0 +1,29 @@
+name: lv_overhead_fault_monitoring_system
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.25.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  firebase_database: ^10.4.0
+  google_maps_flutter: ^2.5.3
+  url_launcher: ^6.2.1
+  geolocator: ^10.1.0
+  intl: ^0.18.1 # Added for DateFormat
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
